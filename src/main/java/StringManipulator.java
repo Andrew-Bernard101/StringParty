@@ -16,4 +16,8 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void redactVowels() {
+        string = string.replaceAll("[aeiouAEIOU]", "*");
+    }
 }
